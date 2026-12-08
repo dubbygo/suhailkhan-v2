@@ -3,188 +3,865 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Suhail Khan — Website Developer | Professional Websites for Salons, Restaurants & Small Businesses</title>
+<title>Suhail Khan — Website Developer | Professional Websites for Salons, Restaurants &amp; Small Businesses</title>
 <meta name="description" content="Suhail Khan builds professional websites for salons, barbershops, restaurants and small businesses in the USA and India. Free demo first, live in 1–2 days. See 14 live demo websites.">
 <meta name="author" content="Suhail Khan">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://suhailkhan-v2.netlify.app/index.html">
+<link rel="canonical" href="https://suhailkhan-v2.netlify.app/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Suhail Khan — Website Developer | Professional Websites for Salons, Restaurants & Small Businesses">
+<meta property="og:title" content="Suhail Khan — Website Developer | Professional Websites for Salons, Restaurants &amp; Small Businesses">
 <meta property="og:description" content="Suhail Khan builds professional websites for salons, barbershops, restaurants and small businesses in the USA and India. Free demo first, live in 1–2 days. See 14 live demo websites.">
-<meta property="og:url" content="https://suhailkhan-v2.netlify.app/index.html">
+<meta property="og:url" content="https://suhailkhan-v2.netlify.app/">
 <meta property="og:image" content="https://suhailkhan-v2.netlify.app/images/founder.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Suhail Khan — Website Developer","description":"Professional websites for salons, barbershops, restaurants and small businesses in the USA and India. Free demo first, delivery in 1–2 days.","url":"https://suhailkhan-v2.netlify.app/","areaServed":["US","IN"],"priceRange":"$900 - $2500","sameAs":["https://www.instagram.com/suhailkhan.developer"],"founder":{"@type":"Person","name":"Suhail Khan"}}</script></head>
-<body><nav><div class="nav-in">
-<a class="brand" href="index.html">SUHAIL <span>KHAN</span></a>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Suhail Khan — Website Developer","description":"Professional websites for salons, barbershops, restaurants and small businesses in the USA and India. Free demo first, delivery in 1–2 days.","url":"https://suhailkhan-v2.netlify.app/","areaServed":["US","IN"],"priceRange":"$900 - $2500","sameAs":["https://www.instagram.com/suhailkhan.developer"],"founder":{"@type":"Person","name":"Suhail Khan"}}</script>
+<style>
+:root{--pink:#ff2d55;--gold:#d4af37;--gold2:#ecd27a;--bg:#0a0810;--panel:rgba(16,12,22,.9);--panel2:rgba(24,17,32,.92);--txt:#f5f0ea;--mut:#b8b0c4;--mut2:#8a8296;--line:rgba(212,175,55,.28)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Poppins','Segoe UI',system-ui,-apple-system,sans-serif;overflow-x:hidden}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+#webgl-fallback{position:fixed;inset:0;z-index:0;display:none;align-items:center;justify-content:center;color:var(--mut);font-size:15px;text-align:center;padding:20px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px;position:relative}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:60;background:rgba(10,8,16,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1180px;margin:0 auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{font-weight:900;font-size:21px;letter-spacing:1px;color:#fff}
+.brand span{color:var(--pink)}
+.nav-links{display:flex;align-items:center;gap:22px;font-size:14.5px;font-weight:600}
+.nav-links a.nl{color:#ddd6e8}.nav-links a.nl:hover{color:var(--gold2)}
+.btn{display:inline-block;background:var(--pink);color:#fff;font-weight:700;border-radius:999px;padding:13px 26px;font-size:15.5px;border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(255,45,85,.4)}
+.btn-sm{padding:9px 18px;font-size:14px}
+.btn-white{background:#fff;color:#14101a}
+.btn-gold{background:linear-gradient(135deg,#d4af37,#f4d97a);color:#241a05}
+.btn-outline{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff}
+.btn-wa{background:#22c55e;color:#fff}
+.burger{display:none;background:none;border:0;color:#fff;font-size:26px;cursor:pointer}
+/* cookie banner (same behaviour as v2: choice remembered in localStorage as sk_cookie_choice) */
+#cookie-banner{position:fixed;left:18px;right:18px;bottom:18px;z-index:200;max-width:640px;margin:0 auto;background:#16161f;border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:20px 22px;box-shadow:0 20px 50px rgba(0,0,0,.6);display:none}
+#cookie-banner.show{display:block}
+#cookie-banner p{font-size:14.5px;color:#c9c9da;margin-bottom:14px;line-height:1.6}
+#cookie-banner p a{color:var(--pink);font-weight:600}
+#cookie-banner .cb-btns{display:flex;gap:12px;flex-wrap:wrap}
+#cookie-banner .cb-btns .btn{padding:11px 22px;font-size:14px}
+@media(max-width:640px){#cookie-banner{left:10px;right:10px;bottom:76px}}
+/* layout */
+main{position:relative;z-index:5}
+section{padding:96px 0}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:26px;padding:54px 48px;backdrop-filter:blur(8px)}
+.kicker{display:inline-block;color:var(--gold2);font-weight:800;letter-spacing:2.5px;text-transform:uppercase;font-size:13px;margin-bottom:12px}
+h1{font-size:clamp(58px,10vw,124px);line-height:.95;font-weight:900;letter-spacing:-1px;color:#fff}
+h1 .grad,.grad{background:linear-gradient(90deg,#ff2d55,#ff7a5c,#d4af37);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2.sec-title{font-size:clamp(30px,4.4vw,46px);line-height:1.12;font-weight:800;color:#fff;margin-bottom:14px}
+.sec-sub{color:var(--mut);font-size:17.5px;line-height:1.65;max-width:720px}
+.center{text-align:center}.center .sec-sub{margin:0 auto}
+.lead{color:#ddd6e8;font-size:18.5px;line-height:1.7;max-width:640px}
+.lead-short{display:none}
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding:150px 0 110px;background:radial-gradient(1000px 640px at 26% 42%, rgba(10,8,16,.82), rgba(10,8,16,0) 72%)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,620px) 1fr;gap:48px;align-items:center}
+.eyebrow{color:var(--gold2);font-weight:800;letter-spacing:2.5px;text-transform:uppercase;font-size:13.5px}
+.hero h2{font-size:clamp(24px,3.4vw,36px);color:#fff;margin:14px 0 18px;font-weight:800}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 34px}
+.hero-points{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.hero-points div{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px}
+.hero-points b{display:block;color:#fff;font-size:15px;margin-bottom:4px}
+.hero-points span{color:var(--mut);font-size:13.5px;line-height:1.45}
+.scroll-hint{margin-top:56px;color:var(--mut2);font-size:13.5px;letter-spacing:2px;text-transform:uppercase}
+.scroll-hint b{color:var(--gold2)}
+/* strip */
+.strip{padding:0}
+.strip-in{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;background:linear-gradient(135deg,rgba(255,45,85,.16),rgba(212,175,55,.14));border:1px solid var(--line);border-radius:20px;padding:26px 10px;text-align:center}
+.strip-in b{display:block;font-size:20px;color:#fff}
+.strip-in span{color:var(--mut);font-size:13.5px}
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px}
+.svc{background:var(--panel2);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:30px 26px;display:flex;flex-direction:column}
+.svc:hover{border-color:var(--gold);transform:translateY(-3px);transition:.2s}
+.svc .ic{font-size:34px;margin-bottom:14px}
+.svc h3{font-size:20px;color:#fff;margin-bottom:10px}
+.svc h3 a:hover{color:var(--gold2)}
+.svc p{color:var(--mut);font-size:15px;line-height:1.6;flex:1}
+.svc ul{list-style:none;margin:16px 0}
+.svc ul li{color:#ddd6e8;font-size:14.5px;padding:5px 0 5px 24px;position:relative}
+.svc ul li:before{content:"✓";position:absolute;left:0;color:#22c55e;font-weight:800}
+.price{border-top:1px solid rgba(255,255,255,.1);padding-top:16px;margin-top:6px}
+.price b{display:block;font-size:19px;color:var(--gold2)}
+.price span{color:var(--mut);font-size:13.5px}
+.svc .btn{margin-top:18px;text-align:center}
+.card{background:var(--panel2);border:1px solid rgba(255,255,255,.09);border-radius:20px;overflow:hidden}
+.card:hover{border-color:var(--gold);transform:translateY(-3px);transition:.2s}
+.card img{width:100%;height:200px;object-fit:cover}
+.card-body{padding:22px}
+.tag{display:inline-block;background:rgba(255,45,85,.16);color:#ff8fa8;font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:999px;margin-bottom:10px}
+.tag-food{background:rgba(212,175,55,.16);color:var(--gold2)}
+.tag-barber{background:rgba(47,179,163,.16);color:#7fe0d4}
+.card h3{font-size:19px;color:#fff;margin-bottom:6px}
+.loc{color:var(--mut);font-size:14px;margin-bottom:12px}
+.view{color:var(--gold2);font-weight:700;font-size:14.5px}
+.view:hover{color:#fff}
+.card p{color:var(--mut);font-size:14.5px;line-height:1.6;margin-bottom:14px}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split img{border-radius:22px;border:1px solid var(--line)}
+.split h2{font-size:clamp(28px,3.6vw,40px);color:#fff;line-height:1.15;margin-bottom:16px}
+.split p{color:var(--mut);font-size:16.5px;line-height:1.7;margin-bottom:14px}
+.split .btn{margin-top:10px}
+/* steps */
+.step{background:var(--panel2);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:32px 26px;text-align:center}
+.step-num{width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,#ff2d55,#d4af37);color:#fff;font-size:26px;font-weight:900;display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+.step h3{color:#fff;font-size:19px;margin-bottom:10px}
+.step p{color:var(--mut);font-size:15px;line-height:1.6}
+/* faq */
+.faq-list{max-width:820px;margin:40px auto 0}
+.faq-item{background:var(--panel2);border:1px solid rgba(255,255,255,.09);border-radius:16px;margin-bottom:12px;overflow:hidden}
+.faq-item summary{padding:20px 24px;cursor:pointer;font-weight:700;color:#fff;font-size:16.5px;list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:hover{color:var(--gold2)}
+.faq-item p{padding:0 24px 22px;color:var(--mut);font-size:15.5px;line-height:1.65}
+/* cta / contact */
+.cta{background:linear-gradient(135deg,rgba(255,45,85,.2),rgba(212,175,55,.16));border:1px solid var(--line);border-radius:26px;padding:56px 48px;text-align:center}
+.cta h2{font-size:clamp(28px,4vw,42px);color:#fff;margin-bottom:14px}
+.cta p{color:var(--mut);font-size:17px;max-width:640px;margin:0 auto 28px;line-height:1.65}
+.contact-cards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px;text-align:left}
+.contact-card{background:rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+.contact-card b{display:block;color:#fff;font-size:18px;margin-bottom:8px}
+.contact-card span{display:block;color:var(--mut);font-size:14.5px;line-height:1.55;margin-bottom:18px}
+.contact-card .btn{width:100%;text-align:center}
+.price-card{background:var(--panel2);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:30px 28px}
+.price-card h3{color:#fff;font-size:21px;margin:10px 0 14px}
+.price-card ul{list-style:none}
+.price-card ul li{color:#ddd6e8;font-size:15px;padding:7px 0 7px 24px;position:relative;line-height:1.5}
+.price-card ul li:before{content:"✓";position:absolute;left:0;color:#22c55e;font-weight:800}
+.big{font-size:28px;color:var(--gold2);font-weight:800}
+.per{color:var(--mut);font-size:14.5px;margin:6px 0 18px}
+/* footer */
+footer{position:relative;z-index:5;background:#07050c;border-top:1px solid var(--line);padding:70px 0 30px}
+.foot-big{font-size:clamp(44px,8vw,96px);font-weight:900;color:#fff;line-height:1;letter-spacing:-1px;margin-bottom:8px}
+.foot-big span{color:var(--pink)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:34px;margin-top:44px}
+.foot-grid h4{color:#fff;font-size:15.5px;margin-bottom:14px}
+.foot-grid ul{list-style:none}
+.foot-grid li{margin-bottom:9px}
+.foot-grid a{color:var(--mut);font-size:14.5px}
+.foot-grid a:hover{color:var(--gold2)}
+.foot-grid p{color:var(--mut);font-size:14.5px;line-height:1.65}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:44px;padding-top:22px;color:var(--mut2);font-size:13.5px;text-align:center}
+/* scene chip + floats */
+#sceneChip{position:fixed;right:22px;top:76px;z-index:40;display:flex;align-items:center;gap:10px;background:rgba(10,8,16,.85);border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:14px;font-weight:600;color:#fff;backdrop-filter:blur(8px)}
+#sceneChip i{width:9px;height:9px;border-radius:50%;background:var(--gold2);box-shadow:0 0 12px var(--gold2);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:40;width:58px;height:58px;border-radius:50%;background:#22c55e;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(34,197,94,.5)}
+.wa-float svg{width:30px;height:30px}
+@media(max-width:900px){
+  .hero-grid,.split,.grid2{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .panel{padding:38px 24px}
+  section{padding:64px 0}
+}
+@media(max-width:640px){
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:rgba(10,8,16,.97);flex-direction:column;align-items:flex-start;padding:18px 22px;gap:16px;border-bottom:1px solid var(--line)}
+  .nav-links.open{display:flex}
+  .burger{display:block}
+  .grid3{grid-template-columns:1fr}
+  .strip-in{grid-template-columns:repeat(2,1fr);gap:18px}
+  .hero-points{grid-template-columns:1fr;gap:10px}
+  .hero-points div{background:#16161a;border:1px solid rgba(212,175,55,.45);padding:14px 16px}
+  .hero-points b{font-size:15px}
+  .hero-points span{font-size:13px}
+  .contact-cards{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  #sceneChip{right:12px;top:64px;left:auto;bottom:auto;font-size:12px;padding:8px 14px}
+  .wa-float{right:12px;bottom:12px;width:52px;height:52px}
+  .hero{padding:100px 0 120px}
+  h1{font-size:clamp(46px,12vw,64px)}
+  .hero h2{font-size:22px;margin:10px 0 12px}
+  .lead{display:none}
+  .lead-short{display:block;font-size:16px;line-height:1.6}
+  .hero-cta{margin:20px 0 24px}
+  .hero-cta .btn{padding:12px 18px;font-size:14.5px}
+  .scroll-hint{display:none}
+}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="webgl-fallback"><p>This page is a 3D experience. Your browser could not start WebGL — the full content below still works.</p></div>
+<nav><div class="nav-in">
+<a class="brand" href="#top">SUHAIL <span>KHAN</span></a>
 <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
-<div class="nav-links" id="nav-links"><a class="nl" href="index.html">Home</a><a class="nl" href="services.html">Services</a><a class="nl" href="portfolio.html">Portfolio</a><a class="nl" href="blog.html">Blog</a><a class="nl" href="dubbygo.html">DubbyGo</a><a class="nl" href="about.html">About</a><a class="nl" href="contact.html">Contact</a>
-<a class="btn btn-pink btn-sm" href="booking.html">Book Now</a></div>
-</div></nav><main><header class="hero"><div class="wrap hero-grid"><div>
-<span class="eyebrow">Website Developer · USA &amp; India</span>
+<div class="nav-links" id="nav-links">
+<a class="nl" href="#services">Services</a>
+<a class="nl" href="#work">Portfolio</a>
+<a class="nl" href="#demo3d">3D Demo</a>
+<a class="nl" href="#dubbygo">DubbyGo</a>
+<a class="nl" href="#blog">Blog</a>
+<a class="nl" href="#faq">FAQ</a>
+<a class="nl" href="#contact">Contact</a>
+<a class="btn btn-pink btn-sm" href="https://suhailkhan-v2.netlify.app/booking.html" target="_blank" rel="noopener">Book Now</a>
+</div></div></nav>
+<main id="top">
+<!-- HERO -->
+<header class="hero"><div class="wrap hero-grid"><div>
+<span class="eyebrow">Website Developer · App Developer · USA &amp; India</span>
 <h1>SUHAIL<br><span class="grad">KHAN</span></h1>
-<h2>Website Developer</h2>
-<p class="lead">I build professional websites that bring you more customers. Beautiful design, your services and prices, gallery, reviews and easy WhatsApp booking — all in one place.</p>
+<h2>I build websites &amp; apps that bring you customers.</h2>
+<p class="lead">I build professional websites that bring you more customers. Beautiful design, your services and prices, gallery, reviews and easy WhatsApp booking — all in one place. Scroll down and walk through my 3D studio.</p>
+<p class="lead lead-short">Professional websites that bring you more customers — design, services, prices, gallery, reviews and WhatsApp booking, all in one place.</p>
 <div class="hero-cta">
-<a class="btn btn-pink" href="portfolio.html">See My Work ↓</a>
+<a class="btn btn-pink" href="#work">See My Work ↓</a>
 <a class="btn btn-white" href="https://wa.me/919625551594?text=Hi%20Suhail%2C%20I%20want%20a%20free%20demo%20website%20for%20my%20business." target="_blank" rel="noopener">Get a Free Demo</a>
 </div>
 <div class="hero-points">
-<div><b>Free Demo First</b>See it before we go ahead</div>
-<div><b>Live in 1–2 Days</b>Fast delivery after approval</div>
-<div><b>USA &amp; India</b>Websites for every business</div>
-</div></div>
-<div class="hero-media">
-<img class="founder" src="images/founder.jpg" alt="Suhail Khan — Website Developer and Founder of DubbyGo">
-<div class="hero-badge"><span>Founder of DubbyGo</span>Social app · Live on Amazon Appstore</div>
+<div><b>Free Demo First</b><span>See it before we go ahead</span></div>
+<div><b>Live in 1–2 Days</b><span>Fast delivery after approval</span></div>
+<div><b>USA &amp; India</b><span>Websites for every business</span></div>
+</div>
+<p class="scroll-hint">Scroll ↓ <b>Walk through the studio</b></p>
 </div></div></header>
-<div class="strip"><div class="wrap strip-in">
+<!-- STRIP -->
+<div class="strip"><div class="wrap"><div class="strip-in">
 <div><b>Free Demo</b><span>for every business</span></div>
 <div><b>1–2 Days</b><span>delivery after approval</span></div>
 <div><b>USA $900–$2,500</b><span>India from ₹4,999</span></div>
 <div><b>14 Live Demos</b><span>salons, restaurants &amp; more</span></div>
-</div></div>
-<section class="alt" id="services"><div class="wrap">
+<div><b>8 Services</b><span>websites, apps &amp; more</span></div>
+</div></div></div>
+<!-- SERVICES -->
+<section id="services"><div class="wrap"><div class="panel">
 <div class="center"><span class="kicker">What I Do</span>
-<h2 class="sec-title">Services &amp; Pricing</h2><p class="sec-sub">One clear price for your work — no hidden charges. Every website starts with a free demo made for your business.</p></div>
-<div class="grid3"><div class="svc reveal"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d55" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
-<h3><a href="service-website-development.html">Website Development</a></h3><p>A complete professional website for your business — services, prices, gallery, reviews and contact, all on one beautiful page.</p>
-<ul><li>Mobile-friendly design</li><li>WhatsApp booking button</li><li>Google-ready setup</li><li>Gallery & reviews section</li></ul>
-<div class="price"><b>USA $900 – $2,500</b><span>India from ₹4,999 · Advance ₹1,000</span></div>
-<div style="margin-top:18px"><a class="btn btn-pink btn-sm" href="service-website-development.html">Learn More →</a></div></div><div class="svc reveal"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d55" stroke-width="1.8" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div>
-<h3><a href="service-app-development.html">App Development</a></h3><p>Android apps for your business — or a full social app like DubbyGo. Built, tested and published with care.</p>
-<ul><li>Android app development</li><li>Simple, fast, easy to use</li><li>Play Store & Amazon publishing help</li><li>Admin panel available</li></ul>
-<div class="price"><b>India from ₹9,999</b><span>Website + App combo ₹12,999 · USA pricing on request</span></div>
-<div style="margin-top:18px"><a class="btn btn-pink btn-sm" href="service-app-development.html">Learn More →</a></div></div><div class="svc reveal"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6 3 12l5 6"/><path d="m16 6 5 6-5 6"/><path d="m13.5 4-3 16"/></svg></div>
-<h3><a href="service-software-development.html">Software Development</a></h3><p>Custom software and web apps that solve your real business problem — billing, booking, records and more.</p>
-<ul><li>Custom web applications</li><li>Billing & booking systems</li><li>Dashboards & admin panels</li><li>Built around your workflow</li></ul>
-<div class="price"><b>Custom Quote</b><span>Share your requirements on WhatsApp for your exact quote</span></div>
-<div style="margin-top:18px"><a class="btn btn-pink btn-sm" href="service-software-development.html">Learn More →</a></div></div><div class="svc reveal"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01M17.32 5H6.68a4 4 0 0 0-3.98 3.59L2 15a3 3 0 0 0 5.1 2.12L9 15h6l1.9 2.12A3 3 0 0 0 22 15l-.7-6.41A4 4 0 0 0 17.32 5z"/></svg></div>
-<h3><a href="service-game-development.html">Game Development</a></h3><p>Fun, polished games for Android — from simple casual games to interactive experiences your players love.</p>
-<ul><li>Android casual games</li><li>Score, levels & challenges</li><li>Playable demos</li><li>Publishing guidance</li></ul>
-<div class="price"><b>Custom Quote</b><span>Share your game idea on WhatsApp for your exact quote</span></div>
-<div style="margin-top:18px"><a class="btn btn-pink btn-sm" href="service-game-development.html">Learn More →</a></div></div><div class="svc reveal"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg></div>
-<h3><a href="service-video-editing.html">Video Editing</a></h3><p>Clean, sharp video edits for reels, ads and YouTube — cuts, captions, music and thumbnails that hold attention.</p>
-<ul><li>Reels & Shorts editing</li><li>Ads & promo videos</li><li>Captions & subtitles</li><li>Thumbnails included</li></ul>
-<div class="price"><b>Per-Project Quote</b><span>Share your video and your idea for your exact quote</span></div>
-<div style="margin-top:18px"><a class="btn btn-pink btn-sm" href="service-video-editing.html">Learn More →</a></div></div><div class="svc reveal"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></div>
-<h3><a href="service-logo-design.html">Logo Design</a></h3><p>A clean, professional logo for your brand — for your website, shop board, visiting cards and social media.</p>
-<ul><li>Modern, clean design</li><li>Files for print & online</li><li>Colour options</li><li>Revisions until you like it</li></ul>
-<div class="price"><b>India from ₹499</b><span>USA pricing on request</span></div>
-<div style="margin-top:18px"><a class="btn btn-pink btn-sm" href="service-logo-design.html">Learn More →</a></div></div><div class="svc reveal"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-<h3><a href="service-google-business.html">Google Business Profile</a></h3><p>Get your business on Google Search and Google Maps so nearby customers find you first when they search.</p>
-<ul><li>Profile creation & setup</li><li>Photos, hours & services</li><li>Maps listing</li><li>Review guidance</li></ul>
-<div class="price"><b>India from ₹999</b><span>USA pricing on request</span></div>
-<div style="margin-top:18px"><a class="btn btn-pink btn-sm" href="service-google-business.html">Learn More →</a></div></div><div class="svc reveal"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
-<h3><a href="service-social-media.html">Social Media Management</a></h3><p>Posts, reels and profile growth for your business — so your Instagram and Facebook keep working while you run your shop.</p>
-<ul><li>Posts & reels</li><li>Profile setup & bio</li><li>Content calendar</li><li>Growth guidance</li></ul>
-<div class="price"><b>India from ₹2,999 / month</b><span>USA pricing on request</span></div>
-<div style="margin-top:18px"><a class="btn btn-pink btn-sm" href="service-social-media.html">Learn More →</a></div></div>
-<div class="svc svc-wide reveal"><div><h3>Every website includes</h3>
-<p>Beautiful long design from top to bottom · Your business name, services &amp; prices · Photo gallery · Customer reviews · WhatsApp &amp; call buttons · FAQ section · Works perfectly on mobile</p></div>
-<a class="btn btn-white" href="https://wa.me/919625551594?text=Hi%20Suhail%2C%20I%20want%20a%20free%20demo%20website%20for%20my%20business." target="_blank" rel="noopener">Start With a Free Demo →</a></div>
-</div></div></section>
-<section id="work"><div class="wrap">
+<h2 class="sec-title">Services &amp; Pricing</h2>
+<p class="sec-sub">One clear price for your work — no hidden charges. Every website starts with a free demo made for your business.</p></div>
+<div class="grid3">
+<div class="svc"><div class="ic">🌐</div><h3><a href="https://suhailkhan-v2.netlify.app/service-website-development.html" target="_blank" rel="noopener">Website Development</a></h3><p>A complete professional website for your business — services, prices, gallery, reviews and contact, all on one beautiful page.</p><ul><li>Mobile-friendly design</li><li>WhatsApp booking button</li><li>Google-ready setup</li><li>Gallery &amp; reviews section</li></ul><div class="price"><b>USA $900 – $2,500</b><span>India from ₹4,999 · Advance ₹1,000</span></div><a class="btn btn-pink" href="https://suhailkhan-v2.netlify.app/service-website-development.html" target="_blank" rel="noopener">Learn More →</a></div>
+<div class="svc"><div class="ic">📱</div><h3><a href="https://suhailkhan-v2.netlify.app/service-app-development.html" target="_blank" rel="noopener">App Development</a></h3><p>Android apps for your business — or a full social app like DubbyGo. Built, tested and published with care.</p><ul><li>Android app development</li><li>Simple, fast, easy to use</li><li>Play Store &amp; Amazon publishing help</li><li>Admin panel available</li></ul><div class="price"><b>India from ₹9,999</b><span>Website + App combo ₹12,999 · USA pricing on request</span></div><a class="btn btn-pink" href="https://suhailkhan-v2.netlify.app/service-app-development.html" target="_blank" rel="noopener">Learn More →</a></div>
+<div class="svc"><div class="ic">💻</div><h3><a href="https://suhailkhan-v2.netlify.app/service-software-development.html" target="_blank" rel="noopener">Software Development</a></h3><p>Custom software and web apps that solve your real business problem — billing, booking, records and more.</p><ul><li>Custom web applications</li><li>Billing &amp; booking systems</li><li>Dashboards &amp; admin panels</li><li>Built around your workflow</li></ul><div class="price"><b>Custom Quote</b><span>Share your requirements on WhatsApp for your exact quote</span></div><a class="btn btn-pink" href="https://suhailkhan-v2.netlify.app/service-software-development.html" target="_blank" rel="noopener">Learn More →</a></div>
+<div class="svc"><div class="ic">🎮</div><h3><a href="https://suhailkhan-v2.netlify.app/service-game-development.html" target="_blank" rel="noopener">Game Development</a></h3><p>Fun, polished games for Android — from simple casual games to interactive experiences your players love.</p><ul><li>Android casual games</li><li>Score, levels &amp; challenges</li><li>Playable demos</li><li>Publishing guidance</li></ul><div class="price"><b>Custom Quote</b><span>Share your game idea on WhatsApp for your exact quote</span></div><a class="btn btn-pink" href="https://suhailkhan-v2.netlify.app/service-game-development.html" target="_blank" rel="noopener">Learn More →</a></div>
+<div class="svc"><div class="ic">🎬</div><h3><a href="https://suhailkhan-v2.netlify.app/service-video-editing.html" target="_blank" rel="noopener">Video Editing</a></h3><p>Clean, sharp video edits for reels, ads and YouTube — cuts, captions, music and thumbnails that hold attention.</p><ul><li>Reels &amp; Shorts editing</li><li>Ads &amp; promo videos</li><li>Captions &amp; subtitles</li><li>Thumbnails included</li></ul><div class="price"><b>Per-Project Quote</b><span>Share your video and your idea for your exact quote</span></div><a class="btn btn-pink" href="https://suhailkhan-v2.netlify.app/service-video-editing.html" target="_blank" rel="noopener">Learn More →</a></div>
+<div class="svc"><div class="ic">✒️</div><h3><a href="https://suhailkhan-v2.netlify.app/service-logo-design.html" target="_blank" rel="noopener">Logo Design</a></h3><p>A clean, professional logo for your brand — for your website, shop board, visiting cards and social media.</p><ul><li>Modern, clean design</li><li>Files for print &amp; online</li><li>Colour options</li><li>Revisions until you like it</li></ul><div class="price"><b>India from ₹499</b><span>USA pricing on request</span></div><a class="btn btn-pink" href="https://suhailkhan-v2.netlify.app/service-logo-design.html" target="_blank" rel="noopener">Learn More →</a></div>
+<div class="svc"><div class="ic">📍</div><h3><a href="https://suhailkhan-v2.netlify.app/service-google-business.html" target="_blank" rel="noopener">Google Business Profile</a></h3><p>Get your business on Google Search and Google Maps so nearby customers find you first when they search.</p><ul><li>Profile creation &amp; setup</li><li>Photos, hours &amp; services</li><li>Maps listing</li><li>Review guidance</li></ul><div class="price"><b>India from ₹999</b><span>USA pricing on request</span></div><a class="btn btn-pink" href="https://suhailkhan-v2.netlify.app/service-google-business.html" target="_blank" rel="noopener">Learn More →</a></div>
+<div class="svc"><div class="ic">💬</div><h3><a href="https://suhailkhan-v2.netlify.app/service-social-media.html" target="_blank" rel="noopener">Social Media Management</a></h3><p>Posts, reels and profile growth for your business — so your Instagram and Facebook keep working while you run your shop.</p><ul><li>Posts &amp; reels</li><li>Profile setup &amp; bio</li><li>Content calendar</li><li>Growth guidance</li></ul><div class="price"><b>India from ₹2,999 / month</b><span>USA pricing on request</span></div><a class="btn btn-pink" href="https://suhailkhan-v2.netlify.app/service-social-media.html" target="_blank" rel="noopener">Learn More →</a></div>
+<div class="svc"><div class="ic">✨</div><h3>Every website includes</h3><p>Beautiful long design from top to bottom · Your business name, services &amp; prices · Photo gallery · Customer reviews · WhatsApp &amp; call buttons · FAQ section · Works perfectly on mobile.</p><ul><li>Long, rich design — never a short plain page</li><li>Real prices, written clearly</li><li>Google-ready structure</li></ul><div class="price"><b>Free demo first</b><span>See it before we go ahead</span></div><a class="btn btn-gold" href="https://wa.me/919625551594?text=Hi%20Suhail%2C%20I%20want%20a%20free%20demo%20website%20for%20my%20business." target="_blank" rel="noopener">Start With a Free Demo →</a></div>
+</div></div></div></section>
+<!-- PORTFOLIO -->
+<section id="work"><div class="wrap"><div class="panel">
 <div class="center"><span class="kicker">Recent Work</span>
-<h2 class="sec-title">Live Demo Websites I Built</h2><p class="sec-sub">These are real demo websites I made for real businesses. Open any of them and see the quality for yourself — this is the standard your website will get.</p></div>
-<div class="grid3"><div class="card reveal"><img src="images/food-indian.jpg" alt="Rasa Indian Grub">
-<div class="card-body"><span class="tag tag-food">Restaurant</span><h3>Rasa Indian Grub</h3>
-<div class="loc">Indian Restaurant · Houston, TX, USA</div><a class="view" href="case-rasa-indian-grub.html">View case study →</a></div></div><div class="card reveal"><img src="images/salon-6.jpg" alt="Emilia's Beauty Salon">
-<div class="card-body"><span class="tag tag-salon">Beauty Salon</span><h3>Emilia's Beauty Salon</h3>
-<div class="loc">Beauty Salon · Houston, TX, USA</div><a class="view" href="case-emilias-beauty-salon.html">View case study →</a></div></div><div class="card reveal"><img src="images/salon-spa.jpg" alt="Daurin's Hair Salon and Spa">
-<div class="card-body"><span class="tag tag-salon">Hair Salon & Spa</span><h3>Daurin's Hair Salon and Spa</h3>
-<div class="loc">Hair Salon & Spa · Jersey City, NJ, USA</div><a class="view" href="case-daurins-hair-salon.html">View case study →</a></div></div><div class="card reveal"><img src="images/food-2.jpg" alt="Bismillah Express">
-<div class="card-body"><span class="tag tag-food">Restaurant</span><h3>Bismillah Express</h3>
-<div class="loc">Restaurant · Houston, TX, USA</div><a class="view" href="case-bismillah-express.html">View case study →</a></div></div><div class="card reveal"><img src="images/salon-hero.jpg" alt="Priscilla's Hair Fashions">
-<div class="card-body"><span class="tag tag-salon">Hair Salon</span><h3>Priscilla's Hair Fashions</h3>
-<div class="loc">Hair Salon · Artesia, CA, USA</div><a class="view" href="https://dubbygo.github.io/priscillas-hair-fashions/" target="_blank" rel="noopener">View live demo →</a></div></div><div class="card reveal"><img src="images/salon-2.jpg" alt="La Regina Beauty Salon">
-<div class="card-body"><span class="tag tag-salon">Beauty Salon</span><h3>La Regina Beauty Salon</h3>
-<div class="loc">Beauty Salon · Artesia, CA, USA</div><a class="view" href="https://dubbygo.github.io/la-regina-beauty-salon/" target="_blank" rel="noopener">View live demo →</a></div></div></div>
-<div style="text-align:center;margin-top:44px"><a class="btn btn-outline" href="portfolio.html">View Full Portfolio →</a></div>
-</div></section>
-<section class="alt"><div class="wrap"><div class="split reveal">
+<h2 class="sec-title">14 Live Demo Websites I Built</h2>
+<p class="sec-sub">These are real demo websites I made for real businesses. Open any of them and see the quality for yourself — this is the standard your website will get.</p></div>
+<div class="grid3">
+<div class="card"><img src="images/food-indian.jpg" alt="Rasa Indian Grub"><div class="card-body"><span class="tag tag-food">Restaurant</span><h3>Rasa Indian Grub</h3><div class="loc">Indian Restaurant · Houston, TX, USA</div><a class="view" href="https://suhailkhan-v2.netlify.app/case-rasa-indian-grub.html" target="_blank" rel="noopener">View case study →</a></div></div>
+<div class="card"><img src="images/salon-6.jpg" alt="Emilia's Beauty Salon"><div class="card-body"><span class="tag">Beauty Salon</span><h3>Emilia's Beauty Salon</h3><div class="loc">Beauty Salon · Houston, TX, USA</div><a class="view" href="https://suhailkhan-v2.netlify.app/case-emilias-beauty-salon.html" target="_blank" rel="noopener">View case study →</a></div></div>
+<div class="card"><img src="images/salon-spa.jpg" alt="Daurin's Hair Salon and Spa"><div class="card-body"><span class="tag">Hair Salon &amp; Spa</span><h3>Daurin's Hair Salon and Spa</h3><div class="loc">Hair Salon &amp; Spa · Jersey City, NJ, USA</div><a class="view" href="https://suhailkhan-v2.netlify.app/case-daurins-hair-salon.html" target="_blank" rel="noopener">View case study →</a></div></div>
+<div class="card"><img src="images/food-2.jpg" alt="Bismillah Express"><div class="card-body"><span class="tag tag-food">Restaurant</span><h3>Bismillah Express</h3><div class="loc">Restaurant · Houston, TX, USA</div><a class="view" href="https://suhailkhan-v2.netlify.app/case-bismillah-express.html" target="_blank" rel="noopener">View case study →</a></div></div>
+<div class="card"><img src="images/food-3.jpg" alt="Shagun Desi Kitchen"><div class="card-body"><span class="tag tag-food">Restaurant</span><h3>Shagun Desi Kitchen</h3><div class="loc">Indian Restaurant · Irving, TX, USA</div><a class="view" href="https://suhailkhan-v2.netlify.app/case-shagun-desi-kitchen.html" target="_blank" rel="noopener">View case study →</a></div></div>
+<div class="card"><img src="images/salon-5.jpg" alt="Shaheen Beauty Salon"><div class="card-body"><span class="tag">Beauty Salon</span><h3>Shaheen Beauty Salon</h3><div class="loc">Beauty Salon · Chicago, IL, USA</div><a class="view" href="https://suhailkhan-v2.netlify.app/case-shaheen-beauty-salon.html" target="_blank" rel="noopener">View case study →</a></div></div>
+<div class="card"><img src="images/salon-hero.jpg" alt="Priscilla's Hair Fashions"><div class="card-body"><span class="tag">Hair Salon</span><h3>Priscilla's Hair Fashions</h3><div class="loc">Hair Salon · Artesia, CA, USA</div><a class="view" href="https://dubbygo.github.io/priscillas-hair-fashions/" target="_blank" rel="noopener">View live demo →</a></div></div>
+<div class="card"><img src="images/salon-2.jpg" alt="La Regina Beauty Salon"><div class="card-body"><span class="tag">Beauty Salon</span><h3>La Regina Beauty Salon</h3><div class="loc">Beauty Salon · Artesia, CA, USA</div><a class="view" href="https://dubbygo.github.io/la-regina-beauty-salon/" target="_blank" rel="noopener">View live demo →</a></div></div>
+<div class="card"><img src="images/salon-3.jpg" alt="Redefine Beyond Beauty"><div class="card-body"><span class="tag">Beauty Salon</span><h3>Redefine Beyond Beauty</h3><div class="loc">Beauty Salon · Fremont, CA, USA</div><a class="view" href="https://dubbygo.github.io/redefine-beyond-beauty/" target="_blank" rel="noopener">View live demo →</a></div></div>
+<div class="card"><img src="images/salon-brows.jpg" alt="BB Brows Studio"><div class="card-body"><span class="tag">Brows &amp; Beauty</span><h3>BB Brows Studio</h3><div class="loc">Brows &amp; Beauty · Fremont, CA, USA</div><a class="view" href="https://dubbygo.github.io/bb-brows-studio/" target="_blank" rel="noopener">View live demo →</a></div></div>
+<div class="card"><img src="images/salon-4.jpg" alt="Turning Heads Salon"><div class="card-body"><span class="tag">Hair Salon</span><h3>Turning Heads Salon</h3><div class="loc">Hair Salon · New Egypt, NJ, USA</div><a class="view" href="https://dubbygo.github.io/turning-heads-salon/" target="_blank" rel="noopener">View live demo →</a></div></div>
+<div class="card"><img src="images/food-4.jpg" alt="Bikaner Indian Restaurant"><div class="card-body"><span class="tag tag-food">Restaurant</span><h3>Bikaner Indian Restaurant</h3><div class="loc">Indian Restaurant · Irving, TX, USA</div><a class="view" href="https://dubbygo.github.io/bikaner-indian-restaurant/" target="_blank" rel="noopener">View live demo →</a></div></div>
+<div class="card"><img src="images/food-5.jpg" alt="Merit Kabab Palace"><div class="card-body"><span class="tag tag-food">Restaurant</span><h3>Merit Kabab Palace</h3><div class="loc">Restaurant · Jackson Heights, NY, USA</div><a class="view" href="https://dubbygo.github.io/merit-kabab-palace/" target="_blank" rel="noopener">View live demo →</a></div></div>
+<div class="card"><img src="images/barber.jpg" alt="The Premium Barbershop"><div class="card-body"><span class="tag tag-barber">Barbershop</span><h3>The Premium Barbershop</h3><div class="loc">Barbershop · Irving, TX, USA</div><a class="view" href="https://dubbygo.github.io/the-premium-barbershop/" target="_blank" rel="noopener">View live demo →</a></div></div>
+</div>
+<div style="text-align:center;margin-top:44px"><a class="btn btn-outline" href="https://suhailkhan-v2.netlify.app/portfolio.html" target="_blank" rel="noopener">View Full Portfolio →</a></div>
+</div></div></section>
+<!-- 3D DEMO SHOWCASE -->
+<section id="demo3d"><div class="wrap"><div class="panel">
+<div class="center"><span class="kicker">3D Demo Websites</span>
+<h2 class="sec-title">See Your Business in 3D Before You Decide</h2>
+<p class="sec-sub">A 3D demo website lets a customer walk through your salon, restaurant or shop before it is built — busy, alive and beautiful. These are 3D demos I made for real salons. Ask for one made for your business.</p></div>
+<div class="grid3">
+<div class="card"><img src="images/salon-spa.jpg" alt="Suhana Salon 3D demo"><div class="card-body"><span class="tag">3D Demo</span><h3>Suhana Salon</h3><div class="loc">3D salon — massage, haircut &amp; wash scenes</div><a class="view" href="https://dubbygo.github.io/suhana-salon/" target="_blank" rel="noopener">Open the 3D demo →</a></div></div>
+<div class="card"><img src="images/salon-3.jpg" alt="AJ Hair Studio Salon 3D demo"><div class="card-body"><span class="tag">3D Demo</span><h3>AJ Hair Studio Salon</h3><div class="loc">3D salon — Koramangala, Bengaluru</div><a class="view" href="https://dubbygo.github.io/aj-hair-studio-salon/" target="_blank" rel="noopener">Open the 3D demo →</a></div></div>
+<div class="card"><img src="images/salon-4.jpg" alt="House Of Hair Salon 3D demo"><div class="card-body"><span class="tag">3D Demo</span><h3>House Of Hair Salon</h3><div class="loc">3D salon — Venkatapura, Bengaluru</div><a class="view" href="https://dubbygo.github.io/house-of-hair-salon/" target="_blank" rel="noopener">Open the 3D demo →</a></div></div>
+</div>
+<div style="text-align:center;margin-top:40px"><p style="color:var(--mut);font-size:16px;margin-bottom:22px">Want a 3D demo of your business? Message me your business name — I will build one for you.</p><a class="btn btn-gold" href="https://wa.me/919625551594?text=Hi%20Suhail%2C%20I%20want%20a%203D%20demo%20website%20for%20my%20business." target="_blank" rel="noopener">Ask for a 3D Demo →</a></div>
+</div></div></section>
+<!-- DUBBYGO -->
+<section id="dubbygo"><div class="wrap"><div class="panel"><div class="split">
+<div><img src="images/founder.jpg" alt="Suhail Khan — Founder of DubbyGo"></div>
 <div><span class="kicker">My Own App</span>
 <h2>I'm the Founder of DubbyGo</h2>
 <p>DubbyGo is a social app I built — create, share and grow with reels, stories, chat and live. It is live on the Amazon Appstore, with the official launch on 01 January 2027.</p>
 <p>When you work with me, you work with a developer who has built and published a real app — not just websites. That experience goes into every project.</p>
-<a class="btn btn-pink" href="dubbygo.html">About DubbyGo →</a></div>
-<div><img src="images/founder.jpg" alt="DubbyGo — social app by Suhail Khan"></div>
-</div></div></section>
-<section id="process"><div class="wrap">
+<p><strong style="color:#fff">Creator program:</strong> 1,000 followers and 150,000 views in 3 months opens the way to earning from your content.</p>
+<a class="btn btn-pink" href="https://suhailkhan-v2.netlify.app/dubbygo.html" target="_blank" rel="noopener">About DubbyGo →</a>&nbsp;
+<a class="btn btn-outline" href="https://dubbygo.github.io/dubbygo/" target="_blank" rel="noopener">Visit DubbyGo Website →</a></div>
+</div></div></div></section>
+<!-- PROCESS -->
+<section id="process"><div class="wrap"><div class="panel">
 <div class="center"><span class="kicker">Simple Process</span>
-<h2 class="sec-title">How It Works</h2><p class="sec-sub">Three simple steps — and your business is online with a professional website.</p></div>
+<h2 class="sec-title">How It Works</h2>
+<p class="sec-sub">Three simple steps — and your business is online with a professional website.</p></div>
 <div class="grid3">
-<div class="step reveal"><div class="step-num">1</div><h3>Free Demo First</h3><p>I build a demo website for your business — with your name, services and photos. You see it before we go ahead.</p></div>
-<div class="step reveal"><div class="step-num">2</div><h3>You Approve the Design</h3><p>Tell me what to change — colours, photos, services, prices. We go ahead only when you like the design.</p></div>
-<div class="step reveal"><div class="step-num">3</div><h3>Live in 1–2 Days</h3><p>Your website goes live with everything your customers need — and I show you how to use it on WhatsApp.</p></div>
+<div class="step"><div class="step-num">1</div><h3>Free Demo First</h3><p>I build a demo website for your business — with your name, services and photos. You see it before we go ahead.</p></div>
+<div class="step"><div class="step-num">2</div><h3>You Approve the Design</h3><p>Tell me what to change — colours, photos, services, prices. We go ahead only when you like the design.</p></div>
+<div class="step"><div class="step-num">3</div><h3>Live in 1–2 Days</h3><p>Your website goes live with everything your customers need — and I show you how to use it on WhatsApp.</p></div>
+</div></div></div></section>
+<!-- BLOG -->
+<section id="blog"><div class="wrap"><div class="panel">
+<div class="center"><span class="kicker">Blog</span>
+<h2 class="sec-title">Guides for Small Businesses</h2>
+<p class="sec-sub">Honest, practical guides I wrote for salons, restaurants and small businesses — how to get found on Google, what a website should cost, and how to turn visitors into customers.</p></div>
+<div class="grid3">
+<div class="card"><img src="images/salon-hero.jpg" alt="Why Your Business Needs a Website in 2026"><div class="card-body"><span class="tag">Guide</span><h3>Why Your Business Needs a Website in 2026</h3><div class="loc">8 December 2026 · By Suhail Khan</div><p>Customers search on Google before they visit any shop, salon or restaurant. If your business has no website, those customers find your competitor instead.</p><a class="view" href="https://suhailkhan-v2.netlify.app/article-why-business-needs-website.html" target="_blank" rel="noopener">Read article →</a></div></div>
+<div class="card"><img src="images/food-indian.jpg" alt="How Much Does a Website Cost in India and the USA?"><div class="card-body"><span class="tag">Pricing</span><h3>How Much Does a Website Cost in India and the USA?</h3><div class="loc">8 December 2026 · By Suhail Khan</div><p>Website prices look confusing because every developer quotes differently. This guide explains what a small business website really costs in India and the USA.</p><a class="view" href="https://suhailkhan-v2.netlify.app/article-website-cost-india-usa.html" target="_blank" rel="noopener">Read article →</a></div></div>
+<div class="card"><img src="images/salon-2.jpg" alt="Google Business Profile"><div class="card-body"><span class="tag">Google</span><h3>Google Business Profile: Get Found on Google Search and Maps</h3><div class="loc">8 December 2026 · By Suhail Khan</div><p>When someone near you searches "salon near me", Google shows business profiles first. A complete profile puts your business on Google Search and Maps.</p><a class="view" href="https://suhailkhan-v2.netlify.app/article-google-business-profile.html" target="_blank" rel="noopener">Read article →</a></div></div>
+<div class="card"><img src="images/salon-3.jpg" alt="The Complete Salon Website Guide"><div class="card-body"><span class="tag">Salon</span><h3>The Complete Salon Website Guide: Services, Prices, Gallery and Booking</h3><div class="loc">8 December 2026 · By Suhail Khan</div><p>A salon website is not a visiting card — it is your best receptionist. The right pages, photos and booking button turn visitors into appointments.</p><a class="view" href="https://suhailkhan-v2.netlify.app/article-salon-website-guide.html" target="_blank" rel="noopener">Read article →</a></div></div>
+<div class="card"><img src="images/food-3.jpg" alt="The Complete Restaurant Website Guide"><div class="card-body"><span class="tag">Restaurant</span><h3>The Complete Restaurant Website Guide: Menu, Photos, Offers and Orders</h3><div class="loc">8 December 2026 · By Suhail Khan</div><p>Hungry customers decide in seconds. A restaurant website with a clear menu, real food photos, offers and a booking button wins those customers.</p><a class="view" href="https://suhailkhan-v2.netlify.app/article-restaurant-website-guide.html" target="_blank" rel="noopener">Read article →</a></div></div>
+<div class="card"><img src="images/barber.jpg" alt="Website vs Instagram"><div class="card-body"><span class="tag">Strategy</span><h3>Website vs Instagram: Why Your Business Needs Both</h3><div class="loc">8 December 2026 · By Suhail Khan</div><p>Instagram brings attention, but you do not own it. A website is yours forever. The smart move is not choosing one — it is using both together.</p><a class="view" href="https://suhailkhan-v2.netlify.app/article-website-vs-instagram.html" target="_blank" rel="noopener">Read article →</a></div></div>
+</div>
+<div style="text-align:center;margin-top:44px"><a class="btn btn-outline" href="https://suhailkhan-v2.netlify.app/blog.html" target="_blank" rel="noopener">Read All Articles →</a></div>
 </div></div></section>
-<section class="alt"><div class="wrap">
-<div class="center"><span class="kicker">Why Me</span>
-<h2 class="sec-title">Why Choose Suhail Khan</h2></div>
-<div class="grid2">
-<div class="why reveal"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d55" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><div><h3>Free demo before you decide</h3><p>You see your website first. No guessing, no blind decisions — the demo shows you exactly what you will get.</p></div></div>
-<div class="why reveal"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d55" stroke-width="1.8" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div><div><h3>Live in 1–2 days</h3><p>Once you approve the demo, your website is ready fast — no waiting for weeks.</p></div></div>
-<div class="why reveal"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6 3 12l5 6"/><path d="m16 6 5 6-5 6"/><path d="m13.5 4-3 16"/></svg></div><div><h3>Real work you can check</h3><p>14 live demo websites are on this site. Open them and judge the quality yourself.</p></div></div>
-<div class="why reveal"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><h3>Built for Google Search</h3><p>Your website is made to show up when customers search for your business on Google.</p></div></div>
-<div class="why reveal"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div><div><h3>Direct WhatsApp support</h3><p>Talk to me directly on WhatsApp — no middlemen, no waiting on hold.</p></div></div>
-<div class="why reveal"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg></div><div><h3>USA &amp; India</h3><p>I build websites for businesses in the USA and India — salons, restaurants, shops and more.</p></div></div>
-</div></div></section>
-<section class="alt"><div class="wrap"><div class="center"><span class="kicker">Questions</span>
-<h2 class="sec-title">Frequently Asked Questions</h2></div>
-<div class="faq-list"><details class="faq-item"><summary>How much does a website cost?</summary><p>For USA businesses, a website costs $900–$2,500 depending on pages and features. In India, websites start from ₹4,999. You get a free demo first, then the exact price for your website.</p></details><details class="faq-item"><summary>How long does it take?</summary><p>1–2 days after you approve the demo design. The demo itself is usually ready within a day of our first chat.</p></details><details class="faq-item"><summary>Is the demo really free?</summary><p>Yes. Every project starts with a free demo website made for your business — you see it first, and we go ahead only if you like it.</p></details><details class="faq-item"><summary>What do you need from me?</summary><p>Just your business name, your services and prices, a few photos, and your phone or WhatsApp number. That is all I need to start your demo.</p></details><details class="faq-item"><summary>Will my website show on Google?</summary><p>Yes — your website is built Google-ready, and I can also set up your Google Business Profile so customers find you on Google Search and Google Maps.</p></details><details class="faq-item"><summary>What if I don't like the demo?</summary><p>Tell me what to change — colours, photos, text, layout. We revise the demo until you approve it. Nothing goes ahead without your approval.</p></details></div></div></section>
-<section><div class="wrap"><div class="cta reveal">
-<h2>Let's Build Your Website</h2><p>Message me now and I will build a free demo website for your business. No obligation — see the demo first, then decide.</p>
+<!-- FAQ -->
+<section id="faq"><div class="wrap"><div class="panel">
+<div class="center"><span class="kicker">Questions</span>
+<h2 class="sec-title">Frequently Asked Questions</h2>
+<p class="sec-sub">Everything clients usually ask — prices, timing, the free demo, booking, and ownership.</p></div>
+<div class="faq-list">
+<details class="faq-item"><summary>How much does a website cost?</summary><p>For USA businesses, $900–$2,500 depending on pages and features. In India, websites start from ₹4,999. You get a free demo first, then the exact price for your website.</p></details>
+<details class="faq-item"><summary>How long does it take?</summary><p>1–2 days after you approve the demo design. The demo itself is usually ready within a day of our first chat.</p></details>
+<details class="faq-item"><summary>Is the demo really free?</summary><p>Yes. Every project starts with a free demo website made for your business — you see it first, and we go ahead only if you like it.</p></details>
+<details class="faq-item"><summary>What do you need from me?</summary><p>Just your business name, your services and prices, a few photos, and your phone or WhatsApp number. That is all I need to start your demo.</p></details>
+<details class="faq-item"><summary>Will my website show on Google?</summary><p>Yes — your website is built Google-ready, and I can also set up your Google Business Profile so customers find you on Google Search and Google Maps.</p></details>
+<details class="faq-item"><summary>What if I don't like the demo?</summary><p>Tell me what to change — colours, photos, text, layout. We revise the demo until you approve it. Nothing goes ahead without your approval.</p></details>
+<details class="faq-item"><summary>How do I book a service?</summary><p>Use the booking page, or message me on WhatsApp. I confirm your booking on WhatsApp and we fix the time together. <a href="https://suhailkhan-v2.netlify.app/booking.html" target="_blank" rel="noopener" style="color:var(--gold2)">Open the booking page →</a></p></details>
+<details class="faq-item"><summary>What is the advance to start?</summary><p>₹1,000 (India) to begin work. The rest is due after you approve the finished work and before final delivery.</p></details>
+<details class="faq-item"><summary>Do you build apps too?</summary><p>Yes — Android apps from ₹9,999 in India, and a website + app combo for ₹12,999. I am also the founder of DubbyGo, a social app live on Amazon Appstore.</p></details>
+<details class="faq-item"><summary>Do you work with USA clients?</summary><p>Yes — I build websites for businesses in the USA and India. USA websites cost $900–$2,500.</p></details>
+<details class="faq-item"><summary>Who owns the website and domain?</summary><p>You do. Domains are always bought in your own account and name, and the website files are delivered to you after the full amount is received.</p></details>
+<details class="faq-item"><summary>Can you help after the website is live?</summary><p>Yes — small fixes and guidance are part of the work. Bigger changes later are quoted separately, honestly.</p></details>
+</div></div></div></section>
+<!-- CONTACT / BOOKING -->
+<section id="contact"><div class="wrap"><div class="cta">
+<span class="kicker">Let's Build Your Website</span>
+<h2>Message me now — your free demo starts today.</h2>
+<p>Message me on WhatsApp with your business name. I will build a free demo website for you — and you decide after seeing it.</p>
 <a class="btn btn-wa" href="https://wa.me/919625551594?text=Hi%20Suhail%2C%20I%20want%20a%20free%20demo%20website%20for%20my%20business." target="_blank" rel="noopener" style="font-size:17px;padding:16px 34px">Chat on WhatsApp</a>
-&nbsp; <a class="btn btn-white" href="booking.html">Book a Free Consultation</a>
+&nbsp; <a class="btn btn-white" href="https://suhailkhan-v2.netlify.app/booking.html" target="_blank" rel="noopener">Book a Free Consultation</a>
 <div class="contact-cards">
-<div class="contact-card"><b>WhatsApp</b><span>Fastest way to reach me — send your business name and I will start your free demo.</span>
-<a class="btn btn-wa" href="https://wa.me/919625551594" target="_blank" rel="noopener">+91 96255 51594</a></div>
-<div class="contact-card"><b>Instagram</b><span>See my work and daily posts — message me there too.</span>
-<a class="btn btn-pink" href="https://www.instagram.com/suhailkhan.developer" target="_blank" rel="noopener">@suhailkhan.developer</a></div>
-</div></div></div></section></main><footer><div class="wrap"><div class="foot-grid">
-<div><div class="foot-brand">SUHAIL <span>KHAN</span></div>
-<p>Website Developer — I build professional websites that bring small businesses more customers. Free demo first, live in 1–2 days. USA &amp; India. Founder of DubbyGo.</p></div>
+<div class="contact-card"><b>WhatsApp</b><span>Fastest way to reach me — send your business name and I will start your free demo.</span><a class="btn btn-wa" href="https://wa.me/919625551594" target="_blank" rel="noopener">+91 96255 51594</a></div>
+<div class="contact-card"><b>Instagram</b><span>See my work and daily posts — message me there too.</span><a class="btn btn-pink" href="https://www.instagram.com/suhailkhan.developer" target="_blank" rel="noopener">@suhailkhan.developer</a></div>
+</div>
+<p style="margin-top:30px;font-size:14.5px;color:var(--mut)">Prices at a glance: Website — USA $900–$2,500 · India from ₹4,999 · Google Business Profile — India from ₹999 · Logo — India from ₹499 · App — India from ₹9,999 · Website + App — ₹12,999 · Advance to start: ₹1,000 (India) · Delivery 1–2 days after demo approval.</p>
+<p style="margin-top:14px;font-size:14px;color:var(--mut2)">Full booking form and contact form live on the main site: <a href="https://suhailkhan-v2.netlify.app/booking.html" target="_blank" rel="noopener" style="color:var(--gold2)">Booking →</a> &nbsp; <a href="https://suhailkhan-v2.netlify.app/contact.html" target="_blank" rel="noopener" style="color:var(--gold2)">Contact →</a> &nbsp; <a href="https://suhailkhan-v2.netlify.app/blog.html" target="_blank" rel="noopener" style="color:var(--gold2)">Blog →</a></p>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div class="foot-big">SUHAIL <span>KHAN</span></div>
+<p style="color:var(--mut);font-size:16px">Website Developer — I build professional websites that bring small businesses more customers. Free demo first, live in 1–2 days. USA &amp; India. Founder of DubbyGo.</p>
+<div class="foot-grid">
 <div><h4>Services</h4><ul>
-<li><a href="service-website-development.html">Website Development</a></li>
-<li><a href="service-app-development.html">App Development</a></li>
-<li><a href="service-software-development.html">Software Development</a></li>
-<li><a href="service-game-development.html">Game Development</a></li>
-<li><a href="service-video-editing.html">Video Editing</a></li>
-<li><a href="service-logo-design.html">Logo Design</a></li>
-<li><a href="service-google-business.html">Google Business Profile</a></li>
-<li><a href="service-social-media.html">Social Media</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/service-website-development.html" target="_blank" rel="noopener">Website Development</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/service-app-development.html" target="_blank" rel="noopener">App Development</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/service-software-development.html" target="_blank" rel="noopener">Software Development</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/service-game-development.html" target="_blank" rel="noopener">Game Development</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/service-video-editing.html" target="_blank" rel="noopener">Video Editing</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/service-logo-design.html" target="_blank" rel="noopener">Logo Design</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/service-google-business.html" target="_blank" rel="noopener">Google Business Profile</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/service-social-media.html" target="_blank" rel="noopener">Social Media</a></li>
 </ul></div>
 <div><h4>Company</h4><ul>
-<li><a href="about.html">About Me</a></li>
-<li><a href="portfolio.html">Portfolio</a></li>
-<li><a href="blog.html">Blog</a></li>
-<li><a href="dubbygo.html">DubbyGo App</a></li>
-<li><a href="faq.html">FAQ</a></li>
-<li><a href="booking.html">Book a Service</a></li>
-<li><a href="contact.html">Contact</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/about.html" target="_blank" rel="noopener">About Me</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/portfolio.html" target="_blank" rel="noopener">Portfolio</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/blog.html" target="_blank" rel="noopener">Blog</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/dubbygo.html" target="_blank" rel="noopener">DubbyGo App</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/booking.html" target="_blank" rel="noopener">Book a Service</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/contact.html" target="_blank" rel="noopener">Contact</a></li>
+</ul></div>
+<div><h4>3D Demos</h4><ul>
+<li><a href="https://dubbygo.github.io/suhana-salon/" target="_blank" rel="noopener">Suhana Salon — 3D</a></li>
+<li><a href="https://dubbygo.github.io/aj-hair-studio-salon/" target="_blank" rel="noopener">AJ Hair Studio — 3D</a></li>
+<li><a href="https://dubbygo.github.io/house-of-hair-salon/" target="_blank" rel="noopener">House Of Hair — 3D</a></li>
+<li><a href="#demo3d">3D Demo Showcase</a></li>
 </ul></div>
 <div><h4>Contact &amp; Legal</h4><ul>
 <li><a href="https://wa.me/919625551594" target="_blank" rel="noopener">WhatsApp: +91 96255 51594</a></li>
 <li><a href="https://www.instagram.com/suhailkhan.developer" target="_blank" rel="noopener">Instagram: @suhailkhan.developer</a></li>
-<li><a href="privacy-policy.html">Privacy Policy</a></li>
-<li><a href="cookie-policy.html">Cookie Policy</a></li>
-<li><a href="terms.html">Terms of Service</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/cookie-policy.html" target="_blank" rel="noopener">Cookie Policy</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/terms.html" target="_blank" rel="noopener">Terms of Service</a></li>
+<li><a href="https://suhailkhan-v2.netlify.app/admin.html" target="_blank" rel="noopener">Admin Panel (owner only)</a></li>
 </ul></div>
 </div>
-<div class="foot-bottom">© <span data-year>2026</span> Suhail Khan — Website Developer · Made for small businesses in the USA &amp; India · Founder of DubbyGo</div>
-</div></footer><div id="cookie-banner" role="dialog" aria-label="Cookie consent">
-<p>We use cookies to remember your preferences and understand how visitors use this website. You can accept or decline — the site works either way. Read our <a href="cookie-policy.html">Cookie Policy</a>.</p>
-<div class="cb-btns"><button class="btn btn-pink" id="cookie-accept">Accept Cookies</button>
-<button class="btn btn-outline" id="cookie-decline">Decline</button></div></div>
+<div class="foot-bottom">© <span id="yr">2026</span> Suhail Khan — Website Developer · Made for small businesses in the USA &amp; India · Founder of DubbyGo</div>
+</div></footer>
+<div id="sceneChip"><i></i><span id="sceneName">Welcome — The Developer Studio</span></div>
 <a class="wa-float" href="https://wa.me/919625551594?text=Hi%20Suhail%2C%20I%20want%20a%20free%20demo%20website%20for%20my%20business." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.9c0 5.45-4.44 9.87-9.89 9.87zm8.42-18.29A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.94L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.4z"/></svg></a>
-<div class="mobile-bar">
-<a class="m-wa" href="https://wa.me/919625551594?text=Hi%20Suhail%2C%20I%20want%20a%20free%20demo%20website%20for%20my%20business." target="_blank" rel="noopener">WhatsApp</a>
-<a class="m-book" href="booking.html">Book Now</a>
-<a class="m-ig" href="https://www.instagram.com/suhailkhan.developer" target="_blank" rel="noopener">Instagram</a>
-</div>
-<script src="assets/site.js"></script></body>
+<svg viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.9c0 5.45-4.44 9.87-9.89 9.87zm8.42-18.29A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.94L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.4z"/></svg></a>
+<script src="assets/vendor/three.min.js"></script>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+var burger=document.getElementById('burger'),navLinks=document.getElementById('nav-links');
+burger.addEventListener('click',function(){navLinks.classList.toggle('open');});
+navLinks.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){navLinks.classList.remove('open');});});
+
+(function(){
+var canvas=document.getElementById('gl');
+var renderer;
+try{
+  renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true,alpha:false});
+}catch(e){
+  document.getElementById('webgl-fallback').style.display='flex';
+  canvas.style.display='none';return;
+}
+renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.outputEncoding=THREE.sRGBEncoding;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;
+var scene=new THREE.Scene();
+scene.background=new THREE.Color(0x0a0810);
+scene.fog=new THREE.Fog(0x0a0810,18,34);
+var camera=new THREE.PerspectiveCamera(window.innerWidth<700?70:55,innerWidth/innerHeight,0.1,80);
+function M(c,r,o){var p={color:c,roughness:(r==null?0.7:r),metalness:0.08};if(o)for(var k in o)p[k]=o[k];return new THREE.MeshStandardMaterial(p);}
+function box(w,h,d,mat,x,y,z,parent){var g=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);g.position.set(x,y,z);g.castShadow=true;g.receiveShadow=true;(parent||scene).add(g);return g;}
+function cyl(rt,rb,h,mat,x,y,z,parent,seg){var g=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,seg||20),mat);g.position.set(x,y,z);g.castShadow=true;g.receiveShadow=true;(parent||scene).add(g);return g;}
+function sph(r,mat,x,y,z,parent,ws,hs){var g=new THREE.Mesh(new THREE.SphereGeometry(r,ws||24,hs||18),mat);g.position.set(x,y,z);g.castShadow=true;g.receiveShadow=true;(parent||scene).add(g);return g;}
+function capsule(r,len,mat,x,y,z,parent){var g=new THREE.Mesh(new THREE.CapsuleGeometry(r,len,6,16),mat);g.position.set(x,y,z);g.castShadow=true;g.receiveShadow=true;(parent||scene).add(g);return g;}
+function textTex(lines,opts){
+  opts=opts||{};var W=opts.w||1024,H=opts.h||512;
+  var cv=document.createElement('canvas');cv.width=W;cv.height=H;var c=cv.getContext('2d');
+  c.fillStyle=opts.bg||'#17101f';c.fillRect(0,0,W,H);
+  if(opts.border){c.strokeStyle=opts.border;c.lineWidth=opts.bw||10;c.strokeRect(14,14,W-28,H-28);}
+  c.textAlign='center';c.textBaseline='middle';
+  var y=opts.startY||H/2-(lines.length-1)*opts.gap/2;
+  lines.forEach(function(L){
+    c.font='900 '+(L.size||90)+'px Poppins, Arial, sans-serif';
+    c.fillStyle=L.color||'#ecd27a';
+    c.fillText(L.text,W/2,y);y+=opts.gap||110;
+  });
+  var t=new THREE.CanvasTexture(cv);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return t;
+}
+function signPlane(tex,w,h,x,y,z,ry){
+  var g=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({map:tex}));
+  g.position.set(x,y,z);if(ry)g.rotation.y=ry;scene.add(g);return g;
+}
+scene.add(new THREE.HemisphereLight(0xffe8d6,0x1c1426,0.35));
+scene.add(new THREE.AmbientLight(0xffd9c2,0.18));
+var sun=new THREE.DirectionalLight(0xffe0b3,0.7);
+sun.position.set(4,9,10);sun.castShadow=true;
+sun.shadow.mapSize.set(1024,1024);sun.shadow.camera.left=-11;sun.shadow.camera.right=11;
+sun.shadow.camera.top=11;sun.shadow.camera.bottom=-13;sun.shadow.camera.far=45;scene.add(sun);
+function glow(x,y,z,color,i,dist){var p=new THREE.PointLight(color,i,dist||10,1.7);p.position.set(x,y,z);scene.add(p);return p;}
+
+/* ---------- room ---------- */
+var floorMat=M(0x17101d,0.85);
+var floor=new THREE.Mesh(new THREE.PlaneGeometry(15.5,29),floorMat);
+floor.rotation.x=-Math.PI/2;floor.position.set(0,0,1);floor.receiveShadow=true;scene.add(floor);
+var rug=new THREE.Mesh(new THREE.PlaneGeometry(3.4,26),M(0x2a0d16,0.95));
+rug.rotation.x=-Math.PI/2;rug.position.set(0,0.02,1);rug.receiveShadow=true;scene.add(rug);
+var rugEdge=new THREE.Mesh(new THREE.PlaneGeometry(3.6,26.2),M(0xd4af37,0.6));
+rugEdge.rotation.x=-Math.PI/2;rugEdge.position.set(0,0.015,1);scene.add(rugEdge);
+rugEdge.material=new THREE.MeshBasicMaterial({color:0xd4af37});
+function wall(w,h,x,y,z,ry){var g=new THREE.Mesh(new THREE.PlaneGeometry(w,h),M(0x120d18,0.9));g.position.set(x,y,z);g.rotation.y=ry;g.receiveShadow=true;scene.add(g);return g;}
+wall(29,5,-7.4,2.5,1,Math.PI/2);wall(29,5,7.4,2.5,1,-Math.PI/2);wall(15.5,5,0,2.5,-12.8,0);
+var ceil=new THREE.Mesh(new THREE.PlaneGeometry(15.5,29),M(0x0d0912,0.95));
+ceil.rotation.x=Math.PI/2;ceil.position.set(0,4.9,1);scene.add(ceil);
+for(var li=0;li<5;li++){
+  var strip=box(0.22,0.06,3.2,new THREE.MeshBasicMaterial({color:0xf4d97a}),-4.5+li*2.25,4.82,1,scene);
+  strip.castShadow=false;
+}
+glow(-1.2,3.4,11,0xffd27a,1.1,11);
+glow(0,3.2,-2,0xffe0b3,0.8,12);
+glow(-2.8,3.2,-7.5,0xff2d55,1.0,10);
+glow(2.5,3.0,-11,0x22c55e,0.9,9);
+
+/* ---------- people builders ---------- */
+var SKIN=0xf2c89b,SKIN2=0xe8b184,HAIR_D=0x2b1a12;
+function arm(color,r){
+  var pivot=new THREE.Group();
+  cyl(r,r*0.9,0.42,M(color,0.7),0,-0.21,0,pivot);
+  var elbow=new THREE.Group();elbow.position.set(0,-0.44,0);pivot.add(elbow);
+  cyl(r*0.9,r*0.8,0.4,M(color,0.7),0,-0.2,0,elbow);
+  sph(r*1.05,M(SKIN,0.6),0,-0.44,0,elbow);
+  return {pivot:pivot,elbow:elbow};
+}
+function makePerson(o){
+  o=o||{};
+  var g=new THREE.Group();
+  var top=o.top||0x2f6fd6,bottom=o.bottom||0x2e2a33,hairC=o.hair||HAIR_D,skinC=o.skin||SKIN;
+  cyl(0.11,0.09,0.72,M(bottom,0.8),-0.13,0.36,0,g);
+  cyl(0.11,0.09,0.72,M(bottom,0.8),0.13,0.36,0,g);
+  sph(0.12,M(0x1c1c22,0.7),-0.13,0.05,0.06,g);sph(0.12,M(0x1c1c22,0.7),0.13,0.05,0.06,g);
+  capsule(0.3,0.42,M(top,0.75),0,1.08,0,g);
+  var headG=new THREE.Group();headG.position.set(0,1.62,0);g.add(headG);
+  sph(0.24,M(skinC,0.6),0,0,0,headG);
+  var hair=sph(0.255,M(hairC,0.85),0,0.05,-0.05,headG);hair.scale.set(1,0.95,1);
+  sph(0.12,M(hairC,0.85),0,0.26,-0.02,headG);
+  sph(0.05,M(0x14101a,0.6),-0.09,0.02,0.22,headG);sph(0.05,M(0x14101a,0.6),0.09,0.02,0.22,headG);
+  var armL=arm(top,0.085),armR=arm(top,0.085);
+  armL.pivot.position.set(-0.36,1.42,0);armR.pivot.position.set(0.36,1.42,0);
+  g.add(armL.pivot);g.add(armR.pivot);
+  g.userData={armL:armL,armR:armR,head:headG,body:g};
+  return g;
+}
+
+/* ---------- HERO DESK: Suhail coding, website building on screen ---------- */
+var laptopCv=document.createElement('canvas');laptopCv.width=512;laptopCv.height=320;
+var laptopCtx=laptopCv.getContext('2d');
+var laptopTex=new THREE.CanvasTexture(laptopCv);laptopTex.encoding=THREE.sRGBEncoding;
+function drawWebsite(p){
+  var c=laptopCtx,W=512,H=320;
+  c.fillStyle='#ffffff';c.fillRect(0,0,W,H);
+  c.fillStyle='#14101a';c.fillRect(0,0,W,34);
+  ['#ff5f57','#febc2e','#28c840'].forEach(function(col,i){c.fillStyle=col;c.beginPath();c.arc(22+i*24,17,7,0,7);c.fill();});
+  c.fillStyle='#ff2d55';c.font='900 20px Arial';c.textAlign='left';c.fillText('YOUR BUSINESS',110,24);
+  // header + hero are always fully drawn, so the screen never looks blank;
+  // only the service cards grow in, then the green tick pops
+  var g=c.createLinearGradient(0,34,0,144);g.addColorStop(0,'#ff2d55');g.addColorStop(1,'#d4af37');
+  c.fillStyle=g;c.fillRect(24,50,W-48,110);
+  c.fillStyle='rgba(255,255,255,.92)';c.font='900 26px Arial';c.fillText('WELCOME',44,50+110*0.45);
+  c.fillStyle='#14101a';c.font='700 15px Arial';c.fillText('Services · Gallery · Booking',44,50+110+22);
+  var cardY=50+110+52;
+  for(var i=0;i<3;i++){
+    var ch=Math.max(0,Math.min(1,(p-i*0.25)/0.5))*64;
+    c.fillStyle=['#ffe3ea','#fff4d6','#e3f0ff'][i];c.fillRect(24+i*160,cardY,144,ch);
+    if(ch>30){c.fillStyle='#14101a';c.font='700 13px Arial';c.fillText(['Haircut','Colour','Spa'][i],34+i*160,cardY+22);}
+  }
+  if(p>0.95){c.fillStyle='#22c55e';c.beginPath();c.arc(W-40,H-26,16,0,7);c.fill();c.fillStyle='#fff';c.font='900 18px Arial';c.textAlign='center';c.fillText('✓',W-40,H-20);}
+  laptopTex.needsUpdate=true;
+}
+drawWebsite(1);
+window.__laptopShot=function(){return laptopCv.toDataURL('image/png');};
+(function(){
+  // desk + chair
+  var g=new THREE.Group();g.position.set(2.6,0,11.2);g.rotation.y=-0.35;scene.add(g);
+  box(3.4,0.1,1.5,M(0x6b4423,0.55),0,0.78,0,g);
+  box(0.12,0.78,1.3,M(0x241a12,0.7),-1.55,0.39,0,g);
+  box(0.12,0.78,1.3,M(0x241a12,0.7),1.55,0.39,0,g);
+  box(0.5,0.5,0.5,M(0x1f1826,0.7),-1.2,0.28,0.3,g);
+  // laptop: base + glowing screen showing a website being built
+  box(0.95,0.04,0.62,M(0x2b2b33,0.4,{metalness:0.6}),0,0.85,0.1,g);
+  var scr=new THREE.Mesh(new THREE.PlaneGeometry(0.95,0.6),new THREE.MeshBasicMaterial({map:laptopTex}));
+  scr.position.set(0,1.18,0.02);scr.rotation.x=-0.12;g.add(scr);
+  box(0.99,0.64,0.03,M(0x14101a,0.5),0,1.18,-0.01,g);
+  // code monitor on the desk (second screen)
+  var codeCv=document.createElement('canvas');codeCv.width=512;codeCv.height=320;
+  var cc=codeCv.getContext('2d');cc.fillStyle='#0d0a14';cc.fillRect(0,0,512,320);
+  cc.font='700 22px monospace';cc.textAlign='left';
+  var lines=[['const website = build(', '#ecd27a'],['  yourBusiness,', '#7fe0d4'],['  { demo: "free",', '#f5f0ea'],['    live: "1-2 days" }', '#f5f0ea'],[');', '#ecd27a'],['// customers are coming…', '#8a8296']];
+  lines.forEach(function(L,i){cc.fillStyle=L[1];cc.fillText(L[0],26,52+i*40);});
+  var codeTex=new THREE.CanvasTexture(codeCv);codeTex.encoding=THREE.sRGBEncoding;
+  var mon=new THREE.Mesh(new THREE.PlaneGeometry(1.05,0.66),new THREE.MeshBasicMaterial({map:codeTex}));
+  mon.position.set(1.35,1.25,-0.15);mon.rotation.y=-0.35;mon.rotation.x=-0.05;g.add(mon);
+  box(1.1,0.7,0.03,M(0x14101a,0.5),1.36,1.25,-0.19,g).rotation.y=-0.35;
+  cyl(0.05,0.07,0.45,M(0x2b2b33,0.5),1.35,0.85,-0.15,g);
+  // coffee mug + notebook
+  cyl(0.07,0.06,0.12,M(0xff2d55,0.5),-1.35,0.9,0.35,g);
+  box(0.4,0.03,0.3,M(0xecd27a,0.6),1.35,0.85,0.45,g);
+  // office chair
+  box(0.62,0.1,0.6,M(0x1c1c22,0.6),0,0.48,-1.15,g);
+  box(0.62,0.7,0.09,M(0x1c1c22,0.6),0,0.95,-1.42,g);
+  cyl(0.05,0.05,0.45,M(0x8a8f96,0.4,{metalness:0.8}),0,0.24,-1.15,g);
+  // SUHAIL — seated coder, pink top, typing
+  var s=new THREE.Group();s.position.set(0,0,-1.05);s.rotation.y=0;g.add(s);
+  cyl(0.13,0.11,0.42,M(0x2e2a33,0.8),-0.15,0.62,0,s);
+  cyl(0.13,0.11,0.42,M(0x2e2a33,0.8),0.15,0.62,0,s);
+  var torso=new THREE.Group();torso.position.set(0,0.78,0);torso.rotation.x=0.18;s.add(torso);
+  capsule(0.3,0.42,M(0xff2d55,0.75),0,0.32,0,torso);
+  var headG=new THREE.Group();headG.position.set(0,0.82,0.02);torso.add(headG);
+  sph(0.24,M(SKIN,0.6),0,0,0,headG);
+  var hair=sph(0.255,M(HAIR_D,0.85),0,0.05,-0.05,headG);hair.scale.set(1,0.95,1);
+  sph(0.05,M(0x14101a,0.6),-0.09,0.02,0.22,headG);sph(0.05,M(0x14101a,0.6),0.09,0.02,0.22,headG);
+  headG.rotation.x=0.28;
+  var aL=arm(0xff2d55,0.085),aR=arm(0xff2d55,0.085);
+  aL.pivot.position.set(-0.36,0.62,0.05);aR.pivot.position.set(0.36,0.62,0.05);
+  aL.pivot.rotation.x=-1.15;aL.pivot.rotation.z=0.25;aL.elbow.rotation.x=-0.5;
+  aR.pivot.rotation.x=-1.15;aR.pivot.rotation.z=-0.25;aR.elbow.rotation.x=-0.5;
+  torso.add(aL.pivot);torso.add(aR.pivot);
+  window.__coder={armL:aL,armR:aR,head:headG,torso:torso};
+})();
+
+/* ---------- CUSTOMERS walking in with phones ---------- */
+var walkers=[];
+(function(){
+  var defs=[
+    {top:0x2f6fd6,skin:SKIN,x:-3.8,off:0},
+    {top:0xff6b6b,skin:SKIN2,x:-5.3,off:1.5},
+    {top:0x1f9d6b,skin:SKIN,x:-4.6,off:3.0}
+  ];
+  defs.forEach(function(d,i){
+    var p=makePerson({top:d.top,skin:d.skin});
+    p.scale.setScalar(0.92);
+    p.position.set(d.x,0,12.2);p.rotation.y=Math.PI;scene.add(p);
+    p.userData.armR.pivot.rotation.x=-1.2;p.userData.armR.pivot.rotation.z=-0.2;p.userData.armR.elbow.rotation.x=-0.5;
+    var phone=box(0.09,0.16,0.02,M(0x14101a,0.4),0,-0.52,0.04,p.userData.armR.elbow);
+    var scr=new THREE.Mesh(new THREE.PlaneGeometry(0.075,0.14),new THREE.MeshBasicMaterial({color:0x7fe0d4}));
+    scr.position.set(0,-0.52,0.055);p.userData.armR.elbow.add(scr);
+    walkers.push({g:p,baseX:d.x,off:d.off,phone:scr});
+  });
+})();
+
+/* ---------- SERVICES WALL: 8 glowing panels ---------- */
+var SERVICES3D=[
+  ['Website','Development','USA $900 - $2,500'],
+  ['App','Development','India from Rs 9,999'],
+  ['Software','Development','Custom Quote'],
+  ['Game','Development','Custom Quote'],
+  ['Video','Editing','Per-Project Quote'],
+  ['Logo','Design','India from Rs 499'],
+  ['Google Business','Profile','India from Rs 999'],
+  ['Social Media','Management','India from Rs 2,999/mo']
+];
+(function(){
+  var zs=[6.5,4.3,2.1,-0.1];
+  for(var i=0;i<8;i++){
+    var s=SERVICES3D[i];
+    var left=i<4, idx=i%4;
+    var tex=textTex([
+      {text:s[0],size:64},{text:s[1],size:64},{text:s[2],size:44,color:'#ff8fa8'}
+    ],{bg:'#17101f',border:'#d4af37',w:512,h:384,gap:110,startY:110});
+    var x=left?-6.95:6.95, z=zs[idx];
+    var frame=new THREE.Mesh(new THREE.PlaneGeometry(2.05,1.5),new THREE.MeshBasicMaterial({color:0xd4af37}));
+    frame.position.set(left?-6.97:6.97,1.7,z);frame.rotation.y=left?Math.PI/2:-Math.PI/2;scene.add(frame);
+    var p=new THREE.Mesh(new THREE.PlaneGeometry(1.9,1.35),new THREE.MeshBasicMaterial({map:tex}));
+    p.position.set(left?-6.9:6.9,1.7,z);p.rotation.y=left?Math.PI/2:-Math.PI/2;scene.add(p);
+    glow(left?-6.2:6.2,2.6,z,0xffd27a,0.55,4);
+  }
+})();
+
+/* ---------- PORTFOLIO: 6 glowing demo screens ---------- */
+var DEMOS3D=[
+  ['Rasa Indian Grub','Restaurant · Houston','#ff2d55'],
+  ["Emilia's Beauty Salon",'Beauty · Houston','#d4af37'],
+  ["Daurin's Hair Salon",'Salon & Spa · Jersey City','#2f6fd6'],
+  ['Bismillah Express','Restaurant · Houston','#1f9d6b'],
+  ['Shagun Desi Kitchen','Restaurant · Irving','#e07b39'],
+  ['Shaheen Beauty Salon','Beauty · Chicago','#8e44ad']
+];
+(function(){
+  DEMOS3D.forEach(function(d,i){
+    var row=i<3?0:1, col=i%3;
+    var x=-3.6+col*3.6, z=row===0?-1.4:-3.3;
+    var g=new THREE.Group();g.position.set(x,0,z);g.rotation.y=(col-1)*0.18;scene.add(g);
+    box(0.1,1.05,0.08,M(0x2b2b33,0.5),0,0.52,0,g);
+    box(2.4,1.55,0.1,M(0x14101a,0.5),0,1.55,0,g);
+    var cv=document.createElement('canvas');cv.width=512;cv.height=320;
+    var c=cv.getContext('2d');
+    var gr=c.createLinearGradient(0,0,512,320);gr.addColorStop(0,d[2]);gr.addColorStop(1,'#14101a');
+    c.fillStyle=gr;c.fillRect(0,0,512,320);
+    c.fillStyle='rgba(255,255,255,.92)';c.font='900 44px Arial';c.textAlign='center';
+    var name=d[0];if(name.length>20){var parts=name.split(' ');c.fillText(parts.slice(0,2).join(' '),256,130);c.fillText(parts.slice(2).join(' '),256,185);}
+    else{c.fillText(name,256,150);}
+    c.font='700 26px Arial';c.fillStyle='#ffe9ee';c.fillText(d[1],256,235);
+    c.fillStyle='#22c55e';c.beginPath();c.arc(256,275,10,0,7);c.fill();
+    var tex=new THREE.CanvasTexture(cv);tex.encoding=THREE.sRGBEncoding;
+    var scr=new THREE.Mesh(new THREE.PlaneGeometry(2.25,1.4),new THREE.MeshBasicMaterial({map:tex}));
+    scr.position.set(0,1.55,0.06);g.add(scr);
+    glow(x,2.6,z+0.6,0xffe0b3,0.5,5);
+  });
+})();
+
+/* ---------- 3D DEMO DIORAMA: mini salon ---------- */
+(function(){
+  var g=new THREE.Group();g.position.set(2.9,0,-5.6);scene.add(g);
+  box(3.6,0.22,2.6,M(0x2a2233,0.7),0,0.11,0,g);
+  box(3.7,0.05,2.7,M(0xd4af37,0.4,{metalness:0.7}),0,0.24,0,g);
+  // mini mirror wall
+  var mir=new THREE.Mesh(new THREE.PlaneGeometry(1.6,1.1),new THREE.MeshStandardMaterial({color:0xcfe8ff,roughness:0.1,metalness:0.9}));
+  mir.position.set(0,1.15,-1.1);g.add(mir);
+  box(1.7,1.2,0.06,M(0xd4af37,0.4,{metalness:0.7}),0,1.15,-1.14,g);
+  // mini chairs + figures
+  [[-0.9,0x2f6fd6],[-0.1,0xd6336c],[0.7,0x1f9d6b]].forEach(function(cfg,i){
+    var ch=new THREE.Group();ch.position.set(cfg[0],0.25,0.2);g.add(ch);
+    box(0.42,0.08,0.42,M(0x1c1c22,0.6),0,0.12,0,ch);
+    box(0.42,0.5,0.07,M(0x1c1c22,0.6),0,0.42,-0.19,ch);
+    var f=makePerson({top:cfg[1]});f.scale.setScalar(0.55);f.position.set(cfg[0],0.25,0.55);f.rotation.y=Math.PI;g.add(f);
+  });
+  glow(2.9,3.0,-5.6,0xffd27a,0.9,7);
+  signPlane(textTex([{text:'SEE YOUR BUSINESS',size:72},{text:'IN 3D',size:120,color:'#ff2d55'}],{bg:'#14101a',border:'#d4af37',w:1024,h:384,gap:120}),3.2,1.2,2.9,3.6,-7.2,0);
+})();
+
+/* ---------- DUBBYGO: giant phone + founder sign ---------- */
+(function(){
+  var g=new THREE.Group();g.position.set(-2.9,0,-7.6);g.rotation.y=0.25;scene.add(g);
+  box(1.8,3.5,0.14,M(0x14101a,0.4,{metalness:0.5}),0,1.85,0,g);
+  var cv=document.createElement('canvas');cv.width=512;cv.height=960;
+  var c=cv.getContext('2d');
+  var gr=c.createLinearGradient(0,0,0,960);gr.addColorStop(0,'#ff2d55');gr.addColorStop(1,'#7a1030');
+  c.fillStyle=gr;c.fillRect(0,0,512,960);
+  c.fillStyle='#fff';c.font='900 84px Arial';c.textAlign='center';c.fillText('DubbyGo',256,150);
+  c.font='700 30px Arial';c.fillText('REELS · STORIES · CHAT · LIVE',256,210);
+  var cols=['#ffd166','#7fe0d4','#ff8fa8','#c9a7ff','#9ccc65','#f4d97a'];
+  for(var i=0;i<6;i++){c.fillStyle=cols[i];c.fillRect(28+(i%3)*160,270+Math.floor(i/3)*260,140,230);}
+  c.fillStyle='#fff';c.font='900 40px Arial';c.fillText('LAUNCH',256,880);
+  c.font='900 46px Arial';c.fillText('01 JAN 2027',256,930);
+  var tex=new THREE.CanvasTexture(cv);tex.encoding=THREE.sRGBEncoding;
+  var scr=new THREE.Mesh(new THREE.PlaneGeometry(1.62,3.3),new THREE.MeshBasicMaterial({map:tex}));
+  scr.position.set(0,1.85,0.08);g.add(scr);
+  signPlane(textTex([{text:'FOUNDER OF DUBBYGO',size:62}],{bg:'#14101a',border:'#ff2d55',w:1024,h:200}),3.6,0.7,-2.9,4.1,-9.6,0);
+  glow(-2.9,3.2,-7.6,0xff2d55,1.1,9);
+})();
+
+/* ---------- BLOG WALL: 6 article panels ---------- */
+(function(){
+  var titles=[
+    'Why Your Business','Needs a Website',
+    'Website Cost:','India & USA',
+    'Google Business','Profile',
+    'Salon Website','Guide',
+    'Restaurant Website','Guide',
+    'Website vs','Instagram'
+  ];
+  for(var i=0;i<6;i++){
+    var x=-4.6+i*1.85;
+    var tex=textTex([
+      {text:titles[i*2],size:52},{text:titles[i*2+1],size:52,color:'#ff8fa8'}
+    ],{bg:'#17101f',border:'#d4af37',w:512,h:320,gap:72,startY:120});
+    var p=new THREE.Mesh(new THREE.PlaneGeometry(1.55,0.97),new THREE.MeshBasicMaterial({map:tex}));
+    p.position.set(x,2.3,-12.6);scene.add(p);
+  }
+  // shelf under the panels
+  box(11.5,0.08,0.5,M(0x6b4423,0.6),0,1.72,-12.4,scene);
+  for(var j=0;j<9;j++){
+    box(0.22,0.5+((j*37)%3)*0.12,0.3,M([0xff2d55,0x2f6fd6,0x1f9d6b,0xd4af37,0x8e44ad,0xe07b39][j%6],0.6),-4.8+j*1.2,2.0,-12.4,scene);
+  }
+})();
+
+/* ---------- FINALE: big sign + WhatsApp phone ---------- */
+(function(){
+  signPlane(textTex([{text:'SUHAIL KHAN',size:150}],{bg:'#14101a',border:'#d4af37',w:1024,h:300}),5.4,1.6,0,3.7,-12.6,0);
+  signPlane(textTex([{text:'FREE DEMO FIRST',size:72}],{bg:'#14101a',border:'#22c55e',w:1024,h:200}),3.2,0.62,0,2.5,-12.6,0);
+  var g=new THREE.Group();g.position.set(3.4,0,-11.2);g.rotation.y=-0.3;scene.add(g);
+  box(1.1,2.1,0.1,M(0x14101a,0.4),0,1.15,0,g);
+  var cv=document.createElement('canvas');cv.width=360;cv.height=640;
+  var c=cv.getContext('2d');c.fillStyle='#0b1410';c.fillRect(0,0,360,640);
+  c.fillStyle='#22c55e';c.fillRect(0,0,360,90);c.fillStyle='#fff';c.font='900 34px Arial';c.textAlign='center';c.fillText('WhatsApp',180,58);
+  c.fillStyle='#f5f0ea';c.font='700 30px Arial';c.fillText('+91 96255 51594',180,180);
+  c.font='400 26px Arial';c.fillStyle='#b8b0c4';c.fillText('Send your business name',180,240);
+  c.fillText('and get a free demo.',180,280);
+  var tex=new THREE.CanvasTexture(cv);tex.encoding=THREE.sRGBEncoding;
+  var scr=new THREE.Mesh(new THREE.PlaneGeometry(0.98,1.9),new THREE.MeshBasicMaterial({map:tex}));
+  scr.position.set(0,1.15,0.06);g.add(scr);
+  box(1.3,0.5,0.9,M(0x2a2233,0.7),3.4,0.25,-11.2,scene);
+  glow(3.4,2.4,-11.2,0x22c55e,1.0,8);
+})();
+
+/* ---------- gold dust particles ---------- */
+var pGeo=new THREE.BufferGeometry();
+var pCount=140, pPos=new Float32Array(pCount*3), pSpd=[];
+for(var pi=0;pi<pCount;pi++){
+  pPos[pi*3]=-6.5+Math.random()*13;
+  pPos[pi*3+1]=0.3+Math.random()*4.2;
+  pPos[pi*3+2]=-12+Math.random()*26;
+  pSpd.push(0.1+Math.random()*0.25);
+}
+pGeo.setAttribute('position',new THREE.BufferAttribute(pPos,3));
+var particles=new THREE.Points(pGeo,new THREE.PointsMaterial({color:0xf4d97a,size:0.06,transparent:true,opacity:0.85}));
+scene.add(particles);
+
+/* ---------- camera path ---------- */
+function V3(x,y,z){return new THREE.Vector3(x,y,z);}
+var KEYS=[
+  {p:0.00,pos:V3(1.6,2.2,15.0),look:V3(2.0,1.3,10.6)},
+  {p:0.16,pos:V3(-0.6,2.2,8.6),look:V3(-6.9,1.6,4.0)},
+  {p:0.34,pos:V3(0.6,2.3,4.6),look:V3(0,1.4,-1.8)},
+  {p:0.52,pos:V3(-2.6,2.4,-0.6),look:V3(2.9,1.2,-5.6)},
+  {p:0.68,pos:V3(2.4,2.3,-3.8),look:V3(-2.9,1.8,-7.6)},
+  {p:0.84,pos:V3(0.2,2.2,-6.2),look:V3(0,2.2,-12.0)},
+  {p:1.00,pos:V3(0,2.6,-7.2),look:V3(0,2.6,-12.4)}
+];
+function camAt(p,outP,outL){
+  p=Math.max(0,Math.min(1,p));
+  var i=0;while(i<KEYS.length-2 && p>KEYS[i+1].p)i++;
+  var a=KEYS[i],b=KEYS[i+1];
+  var t=(p-a.p)/Math.max(0.0001,(b.p-a.p));t=Math.max(0,Math.min(1,t));t=t*t*(3-2*t);
+  outP.lerpVectors(a.pos,b.pos,t);outL.lerpVectors(a.look,b.look,t);
+}
+var state={p:0},curP=0;
+var _cp=new THREE.Vector3(),_cl=new THREE.Vector3();
+var SCENES=[
+  {p:0.05,t:'Welcome — The Developer Studio'},
+  {p:0.13,t:'Suhail at Work — Your Website, Being Built'},
+  {p:0.28,t:'Services & Pricing'},
+  {p:0.46,t:'Portfolio — 14 Live Demos'},
+  {p:0.60,t:'See Your Business in 3D'},
+  {p:0.75,t:'DubbyGo — The Founder\u2019s App'},
+  {p:0.88,t:'Blog, FAQ & Booking'},
+  {p:0.96,t:'Suhail Khan — Let\u2019s Build Yours'}
+];
+var chip=document.getElementById('sceneName');
+function updateChip(p){
+  var t=SCENES[0].t;
+  SCENES.forEach(function(s){if(p>=s.p)t=s.t;});
+  if(chip.textContent!==t)chip.textContent=t;
+}
+if(window.gsap&&window.ScrollTrigger){
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.to(state,{p:1,ease:'none',scrollTrigger:{trigger:document.body,start:'top top',end:'bottom bottom',scrub:0.3}});
+}else{
+  window.addEventListener('scroll',function(){
+    var max=document.documentElement.scrollHeight-window.innerHeight;
+    state.p=max>0?window.scrollY/max:0;
+  },{passive:true});
+}
+window.__snapCam=function(){curP=state.p;};
+window.__getP=function(){return {target:state.p,cur:curP,scrollY:window.scrollY};};
+function onResize(){
+  camera.aspect=innerWidth/innerHeight;
+  camera.fov=innerWidth<700?70:55;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth,innerHeight);
+}
+window.addEventListener('resize',onResize);onResize();
+var clock=new THREE.Clock();
+var frame=0;
+function animate(){
+  requestAnimationFrame(animate);
+  var dt=Math.min(clock.getDelta(),0.05), t=clock.elapsedTime;
+  curP+=(state.p-curP)*0.12;
+  camAt(curP,_cp,_cl);
+  if(window.innerWidth<700){
+    // phone hero: pull back, look right + up so the desk + coding figure
+    // sit in the band below the text; fades out by p=0.08
+    var hw=Math.max(0,1-curP/0.08);
+    _cp.sub(_cl).multiplyScalar(1.35+0.35*hw).add(_cl);
+    _cl.x+=0.6*hw;
+    _cl.y+=4.0*hw;
+  }
+  camera.position.copy(_cp);camera.lookAt(_cl);
+  // typing
+  var cd=window.__coder;
+  if(cd){
+    cd.armR.pivot.rotation.x=-1.15+Math.sin(t*9)*0.06;
+    cd.armL.pivot.rotation.x=-1.15+Math.sin(t*9+1.4)*0.06;
+    cd.head.rotation.y=Math.sin(t*0.5)*0.12;
+  }
+  // laptop screen builds fast, then holds the finished website (2s build, 5s hold)
+  if(frame%5===0){var cyc=(t+5)%7;drawWebsite(cyc<2?cyc/2:1);}
+  // customers walk in
+  walkers.forEach(function(w){
+    var cyc=(t*0.32+w.off)%4.0;
+    w.g.position.z=12.2-cyc;
+    w.g.position.y=Math.abs(Math.sin(t*4+w.off*2))*0.035;
+    w.g.position.x=w.baseX+Math.sin(t*0.6+w.off)*0.15;
+  });
+  // gold dust drifts up
+  var pos=pGeo.attributes.position.array;
+  for(var i=0;i<pCount;i++){
+    pos[i*3+1]+=pSpd[i]*dt;
+    if(pos[i*3+1]>4.6)pos[i*3+1]=0.3;
+  }
+  pGeo.attributes.position.needsUpdate=true;
+  updateChip(curP);
+  frame++;
+  renderer.render(scene,camera);
+}
+animate();
+})();
+</script>
+<div id="cookie-banner" role="dialog" aria-label="Cookie consent"><p>We use cookies to remember your preferences and understand how visitors use this website. You can accept or decline — the site works either way. Read our <a href="https://suhailkhan-v2.netlify.app/cookie-policy.html">Cookie Policy</a>.</p><div class="cb-btns"><button class="btn" id="cookie-accept">Accept Cookies</button><button class="btn btn-outline" id="cookie-decline">Decline</button></div></div>
+<script>(function(){var banner=document.getElementById("cookie-banner");try{var choice=localStorage.getItem("sk_cookie_choice");if(!choice&&banner)banner.classList.add("show");}catch(e){if(banner)banner.classList.add("show");}function setChoice(v){try{localStorage.setItem("sk_cookie_choice",v);}catch(e){}if(banner)banner.classList.remove("show");}var acc=document.getElementById("cookie-accept");var dec=document.getElementById("cookie-decline");if(acc)acc.addEventListener("click",function(){setChoice("accepted");});if(dec)dec.addEventListener("click",function(){setChoice("declined");});})();</script>
+</body>
 </html>
