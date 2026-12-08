@@ -3,7 +3,7 @@
 window.SK_CONFIG = {
   SUPABASE_URL: "https://jxbgyjcfunnhoyfzcidj.supabase.co",
   SUPABASE_ANON_KEY: "sb_publishable_UJvo_bUznLWSbVirv0rh5g_2F9L6ou_",
-  SITE_URL: "https://dubbygo.github.io/suhailkhan-v2/",
+  SITE_URL: "https://suhailkhan-v2.netlify.app/",
   WHATSAPP_NUMBER: "919625551594",
   INSTAGRAM: "https://www.instagram.com/suhailkhan.developer"
 };
